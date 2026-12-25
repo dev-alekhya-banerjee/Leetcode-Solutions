@@ -18,4 +18,4 @@ class Solution:
             return
         combinations(0)
         return result
-        
+         
